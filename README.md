@@ -87,10 +87,12 @@ Fonte oficial: [Portal de Dados Abertos do TSE](https://dadosabertos.tse.jus.br/
 A fórmula utilizada no portal [DivulgaCandContas](https://divulgacandcontas.tse.jus.br) é $F = (1) - (2)$, considerando a última entrega recepcionada com sucesso no SPCE-WEB do tipo `Final`:
 1. **(1) Somatório dos valores contratados**, desconsiderando as contas DRD: `20320000`, `30020000`, `20330000`, `20340000`, `20370000`, `20380000` e `20390000`.
 2. **(2) Somatório dos valores pagos**, desconsiderando as contas DRD: `20330000`, `20340000`, `20370000`, `20380000` e `20390000`.
-```[cite: 4, 5, 6, 7, 8, 9, 10]
+[cite: 4, 5, 6, 7, 8, 9, 10]
 
 
 
-# Demais atualizações
 
-Cada componente do Grupo fará anotações diretamente no Notebook para melhor entendimento.
+
+## Demais atualizações
+
+# Cada componente do Grupo fará anotações diretamente no Notebook para melhor entendimento.
