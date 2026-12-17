@@ -91,8 +91,21 @@ A fórmula utilizada no portal [DivulgaCandContas](https://divulgacandcontas.tse
 
 
 
+## Perguntas que foram selecionadas:
+
+-->> O maior gasto ficou com qual região, partido e cargo?
+
+-->> Entre os cinco maiores partidos qual foi o maior gasto?  Qual porcentagem correspondente de cada cargo?
+
+-->> Comparativo de gastos x partido região sudeste e nordeste
+
+-->> Partipação de cada partido, Região, nas despesas em 2024.
+
+-->> Participação de Prestação de contas por omissão de cada partido, Região, nas despesas em 2024.
+
 
 
 ## Demais atualizações
 
 # Cada componente do Grupo fará anotações diretamente no Notebook para melhor entendimento.
+
